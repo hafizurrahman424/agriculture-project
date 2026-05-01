@@ -1,0 +1,30 @@
+#navbarNav{
+    margin-right: 100px;
+    
+}
+.nav-item a:hover{
+    background-color: rgb(198, 218, 251);
+    border-radius: 10px;
+}
+.navbar-nav li{
+    margin-right:  20px;
+    font-weight: bold;
+   
+}
+.navbar-nav li a{
+    background-color: rgb(81, 240, 245);
+    border-radius: 10px;
+    
+}
+.title{
+    margin: 50px;
+}
+.about-text{
+    text-align: justify;
+}
+.logo{
+    margin-left: 70px;
+}
+.justify-text {
+  text-align: justify;
+}
